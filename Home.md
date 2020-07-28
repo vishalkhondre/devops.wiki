@@ -12,3 +12,4 @@
 
 # Install Jenkins
 1. https://linuxize.com/post/how-to-install-jenkins-on-centos-7/
+1. https://pkg.jenkins.io/redhat-stable/
