@@ -4,6 +4,7 @@
 * https://try.github.io/
 * https://medium.com/@javinpaul/top-10-free-courses-to-learn-git-and-github-best-of-lot-967aa314ea
 
+# Install Maven
 1. wget https://mirrors.estointernet.in/apache/maven/maven-3/3.6.3/binaries/apache-maven-3.6.3-bin.tar.gz
 1. tar -xvf apache-maven-3.6.3-bin.tar.gz
 1. mv apache-maven-3.6.3 /opt/maven
