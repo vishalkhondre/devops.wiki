@@ -9,3 +9,6 @@
 1. tar -xvf apache-maven-3.6.3-bin.tar.gz
 1. mv apache-maven-3.6.3 /opt/maven
 1. ln -s /opt/maven/bin/mvn /usr/bin/mvn
+
+# Install Jenkins
+1. https://linuxize.com/post/how-to-install-jenkins-on-centos-7/
