@@ -1,5 +1,5 @@
-* ansible_user=vmadmin
-* ansible_password=Fiserv@123
+* ansible_user=aa
+* ansible_password=aaaa
 * ansible_connection=winrm
 * ansible_winrm_server_cert_validation=ignore
 * ansible_winrm_port=5985
