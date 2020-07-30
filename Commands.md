@@ -31,3 +31,6 @@
 ## On Ansible host run below command
 > ansible windows -m win_ping -vvvvv
 
+# get list of directories on Windows machine from Ansible host
+
+> ansible targethost.mydomain.com -m win_command -a "cmd.exe /c dir c:\\"
