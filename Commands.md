@@ -23,4 +23,5 @@
 
 ## Run below command on Windows VM
 > winrm set winrm/config/service/path '@{Basic="true"}'
+
 > winrm set winrm/config/service '@{AllowUnencrypted="true"}'
