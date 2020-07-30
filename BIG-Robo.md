@@ -5,3 +5,7 @@
 * https://www.thebalance.com/what-is-a-robo-advisor-and-how-do-they-work-4097134
 * https://blog.usejournal.com/robo-advisors-4a44608164eb
 * file:///C:/Users/vmadmin/Downloads/The_Future_of_Advisory.pdf
+
+# JOBS TO BE DONE
+* https://uxdesign.cc/8-things-to-use-in-jobs-to-be-done-framework-for-product-development-4ae7c6f3c30b#.y0ovaqula
+* https://brianrhea.com/jobs-to-be-done-examples
