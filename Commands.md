@@ -8,9 +8,9 @@
 
 [windows:vars]
 
-ansible_user=vmadmin
+ansible_user=aa
 
-ansible_password=Fiserv@123
+ansible_password=aa
 
 ansible_connection=winrm
 
