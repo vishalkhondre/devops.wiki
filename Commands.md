@@ -1,5 +1,17 @@
 # Using Ansible - Establish connection with Windows VM 
 ## In ansible hosts file
+
+`[windows]
+10.0.0.6
+
+[windows:vars]
+ansible_user=vmadmin
+ansible_password=Fiserv@123
+ansible_connection=winrm
+ansible_winrm_server_cert_validation=ignore
+ansible_winrm_port=5985
+ansible_winrm_transport=basic
+`
 * ansible_user=aa
 * ansible_password=aaaa
 * ansible_connection=winrm
