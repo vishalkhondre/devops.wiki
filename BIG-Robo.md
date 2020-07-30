@@ -9,6 +9,9 @@
 * https://www.betterment.com/investing/?clickid=XlM39mVUJxyORarwUx0Mo3QUUkiWrpUVMVXHU00&utm_medium=affiliate&utm_source=170911&offer_campaign_id=1c8d4070-1003-4bb0-a4c5-35b3a3a9cf51&dclid=CPuymbqT9eoCFYipaAodD5EIXg
 * https://www.nerdwallet.com/best/investing/robo-advisors
 
+## Architecture
+* https://www.vamsitalkstech.com/?cat=19
+
 # JOBS TO BE DONE
 * https://uxdesign.cc/8-things-to-use-in-jobs-to-be-done-framework-for-product-development-4ae7c6f3c30b#.y0ovaqula
 * https://brianrhea.com/jobs-to-be-done-examples
