@@ -17,3 +17,10 @@
 * https://uxdesign.cc/8-things-to-use-in-jobs-to-be-done-framework-for-product-development-4ae7c6f3c30b#.y0ovaqula
 * https://brianrhea.com/jobs-to-be-done-examples
 * https://www.google.com/imgres?imgurl=https%3A%2F%2Finsights-images.thoughtworks.com%2FThe20Intelligent20Bank2020Article20304_e5dfbdc0ac46420fbf9c222c46ddc9e2.png&imgrefurl=https%3A%2F%2Fwww.thoughtworks.com%2Finsights%2Fblog%2Fintelligent-bank-power-platform-thinking&tbnid=Fq9ESCV-Zb4TJM&vet=10CBEQMyhwahcKEwjgp9-cjPXqAhUAAAAAHQAAAAAQDg..i&docid=odyqo6Oj7_pGJM&w=908&h=512&q=jobs%20to%20be%20done%20examples&ved=0CBEQMyhwahcKEwjgp9-cjPXqAhUAAAAAHQAAAAAQDg
+
+# Resource -
+* https://swanest.com/business/finance/
+* https://moneyexcel.com/22279/top-popular-robo-advisors-india/
+* https://www.outlookindia.com/outlookmoney/magazine/story/robo-advisors-brand-new-way-to-invest-209
+* https://swanest.com/business/finance/
+* https://hackernoon.com/i-am-a-college-student-and-i-built-my-own-robo-advisor-3f31b39dab50
