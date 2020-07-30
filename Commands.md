@@ -33,8 +33,8 @@
 
 ## Get list of directories of Windows machine from Ansible host
 
-> ansible targethost.mydomain.com -m win_command -a "cmd.exe /c dir c:\\"
+> ansible windows -m win_command -a "cmd.exe /c dir c:\\"
 
 ## Fetch facts of Windows VM
 
-> ansible targethost.mydomain.com -m setup
+> ansible windows -m setup
