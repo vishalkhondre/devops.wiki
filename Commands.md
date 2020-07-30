@@ -27,3 +27,6 @@
 > winrm set winrm/config/service/path '@{Basic="true"}'
 
 > winrm set winrm/config/service '@{AllowUnencrypted="true"}'
+
+## On Ansible host run below command
+> ansible windows -m win_ping -vvvvv
