@@ -31,6 +31,3 @@
 ## On Ansible host run below command
 > ansible windows -m win_ping -vvvvv
 
-`
-import pacakge
-`
