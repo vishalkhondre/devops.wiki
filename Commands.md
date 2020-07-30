@@ -1,7 +1,8 @@
 # Using Ansible - Establish connection with Windows VM 
 ## In ansible hosts file
 
-`[windows]
+`
+[windows]
 10.0.0.6
 
 [windows:vars]
