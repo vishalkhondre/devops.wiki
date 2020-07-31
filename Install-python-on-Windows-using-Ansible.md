@@ -6,14 +6,3 @@
 # On Ansible Control Machine (Centos)
 
 ### Create below playbook
-`
----
-- hosts: windows
-  tasks:
-    - 
-      name: Install python using Chocolatey
-      script: installpython.ps1 universe
-      register: out
-
-    - debug: var=out.stdout_lines
-`
