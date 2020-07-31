@@ -17,3 +17,4 @@
 * https://medium.com/devops-dudes/6-tips-to-level-up-your-ansible-code-2f00dedcf5e4
 
 ## Hands-on
+* [Install python on Windows using Ansible](https://github.com/vishalkhondre/devops/wiki/Install-python-on-Windows-using-Ansible)
