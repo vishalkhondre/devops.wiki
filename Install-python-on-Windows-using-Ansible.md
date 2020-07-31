@@ -5,4 +5,6 @@
 
 # On Ansible Control Machine (Centos)
 
-### Create below playbook
+### Create playbook and required Powershell script
+
+* https://github.com/vishalkhondre/devops/tree/master/ansible/install_python
