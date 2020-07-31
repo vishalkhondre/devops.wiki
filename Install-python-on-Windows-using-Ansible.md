@@ -6,7 +6,8 @@
 # On Ansible Control Machine (Centos)
 
 ### Create below playbook
-`---
+`
+---
 - hosts: windows
   tasks:
     - 
