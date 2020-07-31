@@ -18,3 +18,7 @@
 
 ## Hands-on
 * [Install python on Windows using Ansible](https://github.com/vishalkhondre/devops/wiki/Install-python-on-Windows-using-Ansible)
+
+# Ansible Topics
+## Error Handling
+* https://docs.ansible.com/ansible/latest/user_guide/playbooks_error_handling.html
