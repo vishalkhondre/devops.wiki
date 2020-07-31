@@ -29,5 +29,5 @@
 * https://docs.ansible.com/ansible/latest/user_guide/playbooks_error_handling.html
 * https://blog.opstree.com/2019/11/19/error-handling-in-ansible/
 
-# Ansible Cheatsheet
+# Ansible Cheat Sheet
 * https://www.digitalocean.com/community/cheatsheets/how-to-use-ansible-cheat-sheet-guide
