@@ -38,3 +38,7 @@
 ## Fetch facts of Windows VM
 
 > ansible windows -m setup
+
+## Ansible shell module
+
+> ansible localhost -m shell -a "date"
