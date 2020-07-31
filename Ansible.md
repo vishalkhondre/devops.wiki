@@ -13,3 +13,4 @@
 ## Ansible in Action (Hands-on) -
 
 * https://medium.com/@ahmadfarag/ansible-in-action-f2f17706931
+* https://medium.com/edureka/ansible-roles-78d48578aca1
