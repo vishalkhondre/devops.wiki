@@ -18,7 +18,7 @@
 
 ## Hands-on
 * [Install python on Windows using Ansible](https://github.com/vishalkhondre/devops/wiki/Install-python-on-Windows-using-Ansible)
-*[Create EC2 Instance](https://medium.com/datadriveninvestor/devops-using-ansible-to-provision-aws-ec2-instances-3d70a1cb155f)
+* [Create EC2 Instance](https://medium.com/datadriveninvestor/devops-using-ansible-to-provision-aws-ec2-instances-3d70a1cb155f)
 
 # Ansible Topics
 ## Architecture
