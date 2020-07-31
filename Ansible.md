@@ -20,6 +20,8 @@
 * [Install python on Windows using Ansible](https://github.com/vishalkhondre/devops/wiki/Install-python-on-Windows-using-Ansible)
 
 # Ansible Topics
+## Ansible Architecture
+* https://docs.ansible.com/ansible/latest/dev_guide/overview_architecture.html
 ## Error Handling
 * https://docs.ansible.com/ansible/latest/user_guide/playbooks_error_handling.html
 * https://blog.opstree.com/2019/11/19/error-handling-in-ansible/
