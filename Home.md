@@ -21,3 +21,6 @@
 1. sudo pip3 install --upgrade pip
 1. sudo dnf -y install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm
 1. sudo dnf install  --enablerepo epel-playground  ansible
+
+# Install Terraform
+1. sudo dnf -y install wget
