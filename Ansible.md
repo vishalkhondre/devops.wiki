@@ -22,3 +22,4 @@
 # Ansible Topics
 ## Error Handling
 * https://docs.ansible.com/ansible/latest/user_guide/playbooks_error_handling.html
+* https://blog.opstree.com/2019/11/19/error-handling-in-ansible/
