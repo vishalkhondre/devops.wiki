@@ -9,3 +9,7 @@
 ## Ansible Tower -
 
 * https://ansible.github.io/workshops/decks/tower_intro.pdf
+
+## Ansible in Action (Hands-on) -
+
+* https://medium.com/@ahmadfarag/ansible-in-action-f2f17706931
