@@ -5,3 +5,7 @@
 * https://www.ansible.com/hubfs//Ansible%20Automates%20Slide%20Decks/Enterprise%20Grade%20Ansible%20-%20Boston19.pdf
 * https://www.ansible.com/hubfs/2018_Content/AA%20BOS%202018%20Slides/Ansible%20Best%20Practices.pdf
 * https://www.ansible.com/overview/how-ansible-works
+
+## Ansible Tower -
+
+* https://ansible.github.io/workshops/decks/tower_intro.pdf
