@@ -1,0 +1,13 @@
+* https://www.braintreepayments.com/products/braintree-extend
+* https://venmo.com/purchases
+* https://www.zeta.tech/fintech/
+* https://www.dashdevs.com/blog/the-rise-of-ppaas-preparing-for-the-next-wave-of-fintech-disruption/
+* https://economictimes.indiatimes.com/small-biz/startups/newsbuzz/platform-as-a-service-is-a-big-sell-at-fintech/articleshow/71798978.cms
+* https://www.affordplan.com/swasth-opd
+* https://www.indifi.com/
+* https://www.zestmoney.in/
+* https://www.livemint.com/mint-lounge/business-of-life/new-business-models-to-take-fintech-beyond-payments-credit-11584881763699.html
+* https://robinhood.com/signup
+* https://www.fundingcircle.com/uk/how-it-works/
+* https://intl.alipay.com/ihome/index.htm
+* https://www.boardofinnovation.com/blog/10-innovative-fintech-business-models/
