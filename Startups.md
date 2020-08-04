@@ -19,6 +19,7 @@
 * https://www.accenture.com/_acnmedia/pdf-95/accenture-2019-global-financial-services-consumer-study.pdf
 * https://nilsonreport.com/upload/content_promo/The_Nilson_Report_Issue_1164.pdf
 * https://www.ncr.com/content/dam/web/banking/digital-banking-adoption-assets/digital-traditional-adoption-best-practices.pdf
+* https://www.infosys.com/about/knowledge-institute/insights/documents/global-trends-2020.pdf
 
 # FinTech Awards
 * https://www.prweb.com/releases/fintech_breakthrough_honors_standout_fintech_companies_and_solutions_in_2020_awards_program/prweb16974002.htm
