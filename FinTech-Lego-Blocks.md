@@ -30,6 +30,7 @@
 * https://www.malauzai.com/wp-content/uploads/2018/05/CardMGMT_3DIssue1.pdf
 * https://www.cognizant.com/Resources/idc-marketscape-worldwide-payment-system-implementation-services-2018-vendor-assessment.pdf
 * https://maprocessing.com/wp-content/uploads/2017/03/Newsletter-Spring-15.pdf
+* https://www.urmycu.org/newsletters/April2019.pdf
 
 # FinTech Awards
 * https://www.prweb.com/releases/fintech_breakthrough_honors_standout_fintech_companies_and_solutions_in_2020_awards_program/prweb16974002.htm
