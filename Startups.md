@@ -1,4 +1,4 @@
-# startup links
+# Startup links
 * https://www.braintreepayments.com/products/braintree-extend
 * https://venmo.com/purchases
 * https://www.zeta.tech/fintech/
