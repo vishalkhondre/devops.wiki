@@ -28,6 +28,7 @@
 * https://www.ncr.com/content/dam/web/banking/digital-banking-adoption-assets/digital-traditional-adoption-best-practices.pdf
 * https://www.infosys.com/about/knowledge-institute/insights/documents/global-trends-2020.pdf
 * https://www.malauzai.com/wp-content/uploads/2018/05/CardMGMT_3DIssue1.pdf
+* https://www.cognizant.com/Resources/idc-marketscape-worldwide-payment-system-implementation-services-2018-vendor-assessment.pdf
 
 # FinTech Awards
 * https://www.prweb.com/releases/fintech_breakthrough_honors_standout_fintech_companies_and_solutions_in_2020_awards_program/prweb16974002.htm
