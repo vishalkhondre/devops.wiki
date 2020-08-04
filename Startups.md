@@ -1,3 +1,4 @@
+# startup links
 * https://www.braintreepayments.com/products/braintree-extend
 * https://venmo.com/purchases
 * https://www.zeta.tech/fintech/
@@ -11,3 +12,9 @@
 * https://www.fundingcircle.com/uk/how-it-works/
 * https://intl.alipay.com/ihome/index.htm
 * https://www.boardofinnovation.com/blog/10-innovative-fintech-business-models/
+
+# Reports
+* https://www.fintechcouncil.in/pdf/IAMAI-deloitte-fintech-report-july-10.pdf
+* https://www.pwc.in/assets/pdfs/services/crisis-management/covid-19/redefining-the-fintech-experience-impact-of-covid-19.pdf
+* https://www.accenture.com/_acnmedia/pdf-95/accenture-2019-global-financial-services-consumer-study.pdf
+* https://nilsonreport.com/upload/content_promo/The_Nilson_Report_Issue_1164.pdf
