@@ -24,3 +24,6 @@
 * https://www.outlookindia.com/outlookmoney/magazine/story/robo-advisors-brand-new-way-to-invest-209
 * https://swanest.com/business/finance/
 * https://hackernoon.com/i-am-a-college-student-and-i-built-my-own-robo-advisor-3f31b39dab50
+
+# Hypotheses
+* https://www.etventure.com/blog/product-development-through-hypotheses-formulating-hypotheses/
