@@ -27,3 +27,8 @@
 
 # Hypotheses
 * https://www.etventure.com/blog/product-development-through-hypotheses-formulating-hypotheses/
+
+# JTBD
+
+# Pain Vs. Gain
+* https://www.slideshare.net/ypigneur/value-proposition-design-47698911/72-rching_for_Fit1ProblemSolution_Fit2ProductMarket_Fit3Business
