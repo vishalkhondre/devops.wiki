@@ -1,0 +1,1 @@
+Conduct Pilot Hackathon on Picasso Platform, Setup Independent DataScience Kernal for participants, Backend Support during Hackathon, Role based access control for python backend APIs, Introduce Unit Testing framework for Angular (Frontend), Generate basic statistics, App Scan of the Picasso Platform Release on FOD, 	Add, Edit, Update Users
