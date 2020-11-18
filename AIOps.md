@@ -3,3 +3,4 @@
 * https://docs.microsoft.com/en-us/rest/api/monitor/metrics/list
 * https://docs.microsoft.com/en-us/azure/azure-monitor/platform/stream-monitoring-data-event-hubs
 * https://docs.bmc.com/docs/btco113/entities-metrics-and-api-calls-for-azure-resource-manager-model-775471916.html
+* https://github.com/MicrosoftDocs/azure-docs/issues/28457
