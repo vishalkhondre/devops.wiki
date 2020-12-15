@@ -30,3 +30,6 @@
 1. unzip terraform_${TER_VER}_linux_amd64.zip
 1. sudo mv terraform /usr/local/bin/
 1. terraform version
+
+
+https://16b943cc-cc10-4537-8566-a3064a01b929@api.glitch.com/git/emerald-rowan-clove
