@@ -33,3 +33,7 @@
 
 
 https://16b943cc-cc10-4537-8566-a3064a01b929@api.glitch.com/git/emerald-rowan-clove
+
+Learn Linux
+
+https://github.com/RedHatTraining
