@@ -5,3 +5,5 @@
 * https://docs.bmc.com/docs/btco113/entities-metrics-and-api-calls-for-azure-resource-manager-model-775471916.html
 * https://github.com/MicrosoftDocs/azure-docs/issues/28457
 * https://logz.io/blog/azure-monitoring-guide/
+
+* https://medium.com/@yannig.perre_32769/loki-centralization-of-logs-using-the-prometheus-way-3e2d3c7f6227
